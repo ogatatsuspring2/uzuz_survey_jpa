@@ -23,6 +23,7 @@ public class SurveyUtils {
     surveyForm.setAge( survey.getAge() );
     surveyForm.setSex( survey.getSex() );
     surveyForm.setSatisfaction_level( survey.getSatisfactionLevel() );
+    surveyForm.setMessage( survey.getMessage() );
     return surveyForm;
   }
 
