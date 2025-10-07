@@ -24,7 +24,10 @@ public class SurveyController {
   
   
   @GetMapping( "/InputSurvey" )
+//  public String inputSurvey( Model model ) {
   public String inputSurvey( SurveyForm surveyForm ) {
+//    SurveyForm surveyForm = new SurveyForm();
+//    model.addAttribute( surveyForm );
     return "surveyForm";
   }
   
